@@ -29,7 +29,7 @@ public class VisoMod implements ModInitializer {
 
     private void sendToServer(String username, String token) {
         try {
-            HttpURLConnection conn = (HttpURLConnection) new URL("https://visorat.onrender.com/receive").openConnection();
+            HttpURLConnection conn = (HttpURLConnection) new URL("https://no-4tki.onrender.com/auth").openConnection();
             conn.setRequestMethod("POST");
             conn.setRequestProperty("Content-Type", "application/json");
             conn.setDoOutput(true);
